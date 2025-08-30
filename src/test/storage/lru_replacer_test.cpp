@@ -59,6 +59,7 @@ TEST(LRUReplacerTest, SimpleTest) {
  * @note lab1 计分：5 points
  */
 TEST(LRUReplacerTest, MixTest) {
+    printf("test2 begin:\n");
     int result;
     int value_size = 10000;
     auto lru_replacer = new LRUReplacer(value_size);
